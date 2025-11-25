@@ -1,0 +1,1 @@
+There is Python code in format Jupyter Notebook for one question from set of Collaborative Review Task of Financial Econometrics Course of World Quant University program Master Science in Financial Engineering.
